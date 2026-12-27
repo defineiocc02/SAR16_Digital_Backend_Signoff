@@ -1,14 +1,14 @@
-# SAR16_Digital_Backend_Signoff
+# <img src="https://raw.githubusercontent.com/defineiocc02/defineiocc02/main/assets/river.svg" alt="" width="34" height="34"> SAR16 数字后端复核
 
-![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E6%B5%81%E7%89%87%E5%89%8D%E5%A4%8D%E6%A0%B8-bf8700?style=flat-square) ![类型](https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-%E6%95%B0%E5%AD%97%E5%90%8E%E7%AB%AF-6e7781?style=flat-square) ![技术栈](https://img.shields.io/badge/%E6%8A%80%E6%9C%AF%E6%A0%88-Tcl_%C2%B7_Python-6e7781?style=flat-square) ![许可](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF-%E6%9C%AA%E6%8C%87%E5%AE%9A-6e7781?style=flat-square)
+面向 16 位、5 MS/s 分体采样 SAR ADC 数字核 `sar_digi_paper_core` 的后端交接记录。设计使用 SMIC 0.18 µm 1P6M。**尚未完成流片签核。**
 
-> 16 位 5 MS/s 分体采样 SAR ADC 数字核（SMIC 0.18 µm 1P6M）的后端交接复核与签核证据仓库。
+[独立核查](report/SAR16_独立核查报告_20260919.md)　·　[接口前提](report/SAR16_接口契约补充_上电与驱动前提_20260919.md)　·　[交付说明](report/交付说明_README.md)　·　[复核脚本](tools/)
 
-## 这是什么
+## 复核从哪里开始
 
-本仓库记录对一个已交付的 16 位 5 MS/s 分体采样 SAR ADC 数字核 `sar_digi_paper_core` 所做的接手复核、独立核查、缺陷修复与签核，时间集中在 2026-09-18 ~ 09-19。
+核对交付状态时，先确认网表、版图和约束属于同一版，再分别看保持时间、DRC 与 LVS。复用分析方法时，可从 [GDS 查询器](tools/gds_query.py) 和 [原始证据](evidence/) 开始。
 
-面向两类读者：要复核这个数字核当前时序 / 物理验证状态的人，以及要复用其中 GDS 解析、DRC 归因、hold 裁定脚本的人。方法是「每条结论都必须落到仓库内的原始 EDA 报告或自写解析器输出上，对不上就撤回」——被撤回的 12 处判断逐条记在 `docs/_过程记录/`。
+这次交接集中在 2026-09-18 至 09-19。原始报告不支持的 12 处判断已撤回，详见 [过程记录](docs/_过程记录/)。
 
 ## 当前状态
 
@@ -131,7 +131,7 @@ organize_scratch.py  交接目录整理脚本，一次性动作，与仓库其�
 
 ## 相关仓库
 
-暂无直接关联的仓库。
+[数字校准与定点重构](https://github.com/defineiocc02/Digital_process.srcs)可用于理解算法模块。复核本次交付时，以本仓库中的版本和报告为准。
 
 ## 许可
 
