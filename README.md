@@ -1,8 +1,10 @@
-# <img src="https://raw.githubusercontent.com/defineiocc02/defineiocc02/main/assets/river.svg" alt="" width="34" height="34"> SAR16 数字后端复核
+# <img src="https://raw.githubusercontent.com/defineiocc02/defineiocc02/main/assets/river.svg" alt="" width="34" height="34"> SAR16 Digital Back-End Review
+
+An independent review of the digital core for a 16-bit, 5 MS/s split-sampling SAR ADC. Start with the timing and physical verification reports. Hold, DRC and LVS issues remain open.
+
+[Review](report/SAR16_独立核查报告_20260919.md)　·　[Interface assumptions](report/SAR16_接口契约补充_上电与驱动前提_20260919.md)　·　[Handoff](report/交付说明_README.md)　·　[Scripts](tools/)
 
 面向 16 位、5 MS/s 分体采样 SAR ADC 数字核 `sar_digi_paper_core` 的后端交接记录。设计使用 SMIC 0.18 µm 1P6M。**尚未完成流片签核。**
-
-[独立核查](report/SAR16_独立核查报告_20260919.md)　·　[接口前提](report/SAR16_接口契约补充_上电与驱动前提_20260919.md)　·　[交付说明](report/交付说明_README.md)　·　[复核脚本](tools/)
 
 ## 复核从哪里开始
 
